@@ -13,7 +13,7 @@ The writeups are intentionally kept simple and practical instead of full profess
 
 The main goal is to focus on understanding the concepts rather than just collecting solved labs.
 
-## Topics Covered
+## Topics To Be Covered Here
 
 - SQL Injection (SQLi)
 - Cross-Site Scripting (XSS)
